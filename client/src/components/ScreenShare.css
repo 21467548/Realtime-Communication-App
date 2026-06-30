@@ -1,0 +1,20 @@
+.screen-share {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.screen-share button {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.screen-share button:hover {
+  background: #1d4ed8;
+}
